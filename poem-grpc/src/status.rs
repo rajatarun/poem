@@ -288,7 +288,7 @@ impl Status {
         self.message.as_deref()
     }
 
-    /// Attach a error message to this status.
+    /// Attach an error message to this status.
     #[inline]
     pub fn with_message(self, message: impl Display) -> Self {
         Self {
